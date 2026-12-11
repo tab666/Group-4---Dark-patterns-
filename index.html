@@ -1,0 +1,655 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>PAUSE — Protecting Young Indian Consumers from Dark Patterns</title>
+    <link rel="stylesheet" href="style.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <!-- Top Reading Progress Bar -->
+    <div id="progress-bar"></div>
+
+    <!-- Sticky Navigation -->
+    <header class="navbar">
+      <div class="nav-container">
+        <a href="#hero" class="logo">
+          <span class="logo-badge">SciencesPo</span> Behavioral Policy
+        </a>
+        <nav class="nav-links">
+          <a href="#intro" data-en="1. Context" data-hi="1. परिचय"
+            >1. Context</a
+          >
+          <a href="#target" data-en="2. Target" data-hi="2. लक्ष्य"
+            >2. Target</a
+          >
+          <a href="#explore" data-en="3. Explore" data-hi="3. विश्लेषण"
+            >3. Explore</a
+          >
+          <a href="#solution" data-en="4. Solution" data-hi="4. समाधान"
+            >4. Solution</a
+          >
+          <a
+            href="#trial-scale"
+            data-en="5. Trial & Scale"
+            data-hi="5. परीक्षण और विस्तार"
+            >5. Trial & Scale</a
+          >
+          <a href="#references" data-en="References" data-hi="संदर्भ"
+            >References</a
+          >
+        </nav>
+        <button id="lang-toggle" class="lang-btn" title="Switch Language">
+          हिन्दी / EN
+        </button>
+      </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="hero" class="hero">
+      <div class="container">
+        <div
+          class="pill"
+          data-en="BEHAVIORAL PUBLIC POLICY MAKING • TESTS FRAMEWORK"
+          data-hi="व्यवहारिक सार्वजनिक नीति • TESTS ढांचा"
+        >
+          BEHAVIORAL PUBLIC POLICY MAKING • TESTS FRAMEWORK
+        </div>
+        <h1
+          data-en="How to Protect Young Indian Consumers from Dark Patterns on Commerce Websites?"
+          data-hi="ई-कॉमर्स वेबसाइटों पर डार्क पैटर्न से युवा भारतीय उपभोक्ताओं की रक्षा कैसे करें?"
+        >
+          How to Protect Young Indian Consumers from Dark Patterns on Commerce
+          Websites?
+        </h1>
+        <p
+          class="subtitle"
+          data-en="A grassroots behavioral intervention countering artificial urgency and scarcity cues among Indian young adults (18–25)."
+          data-hi="भारतीय युवा वयस्कों (18-25) के बीच कृत्रिम तात्कालिकता और कमी के संकेतों का मुकाबला करने के लिए एक व्यवहारिक हस्तक्षेप।"
+        >
+          A grassroots behavioral intervention countering artificial urgency and
+          scarcity cues among Indian young adults (18-25).
+        </p>
+        <div class="authors">
+          Presenters: <strong>Ana, Iris, Kalyani & Tabara</strong> • SciencesPo
+        </div>
+        <div class="hero-cta">
+          <a
+            href="#solution"
+            class="btn-primary"
+            data-en="Try the Live PAUSE Prototype ↓"
+            data-hi="लाइव PAUSE प्रोटोटाइप आज़माएं ↓"
+            >Try the Live PAUSE Prototype ↓</a
+          >
+          <a
+            href="#intro"
+            class="btn-secondary"
+            data-en="Read Full Report"
+            data-hi="पूरी रिपोर्ट पढ़ें"
+            >Read Full Report</a
+          >
+        </div>
+      </div>
+    </section>
+
+    <!-- 1. Introduction & Social Challenge -->
+    <section id="intro" class="section">
+      <div class="container">
+        <div class="section-header">
+          <span class="step-tag">01 • INTRODUCTION</span>
+          <h2
+            data-en="The Challenge & Why It Matters"
+            data-hi="चुनौती और इसका सामाजिक महत्व"
+          >
+            The Challenge & Why It Matters
+          </h2>
+        </div>
+
+        <p
+          class="lead-text"
+          data-en="Dark patterns are deceptive user interface designs that coerce, steer, or trick consumers into unintended purchases (Mathur et al., 2019). Across India's booming digital market, manipulative design has become the norm rather than the exception."
+          data-hi="डार्क पैटर्न भ्रामक यूजर इंटरफेस डिज़ाइन हैं जो उपभोक्ताओं को अनचाही खरीदारी के लिए मजबूर या गुमराह करते हैं (Mathur et al., 2019)।"
+        >
+          Dark patterns are deceptive user interface designs that coerce, steer,
+          or trick consumers into unintended purchases (Mathur et al., 2019).
+          Across India's booming digital market, manipulative design has become
+          the norm and is a huge issue to tackle.
+        </p>
+
+        <!-- Key Metrics Grid -->
+        <div class="stats-grid">
+          <div class="stat-card">
+            <div class="stat-number">98%</div>
+            <div class="stat-label">
+              Major Indian apps use at least one dark pattern across 12,000
+              screens (ASCI, 2024)
+            </div>
+          </div>
+          <div class="stat-card">
+            <div class="stat-number">+300%</div>
+            <div class="stat-label">
+              Surge in Indian e-commerce consumer complaints over 5 years
+              (Swathi & Sadhana, 2025)
+            </div>
+          </div>
+          <div class="stat-card">
+            <div class="stat-number">48.6%</div>
+            <div class="stat-label">
+              Of surveyed Indian shoppers report post-purchase regret due to
+              dark patterns (Jain, 2025)
+            </div>
+          </div>
+        </div>
+
+        <!-- Focus Cards -->
+        <div class="two-col">
+          <div class="card border-red">
+            <h3>Time-Based Urgency</h3>
+            <p>
+              Countdown timers (<em>"Diwali Offer ends in 10:00 mins!"</em>)
+              that often reset automatically, inducing panic and cutting off
+              rational price comparison.
+            </p>
+          </div>
+          <div class="card border-red">
+            <h3>Quantity-Based Scarcity</h3>
+            <p>
+              Low-stock alerts (<em>"Only 2 left in stock!"</em>) that inflate
+              perceived desirability and trigger Fear of Missing Out (FOMO),
+              showing the strongest correlation with purchase intention (<em
+                >r</em
+              >
+              = .61, Gupta, 2026).
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. Target (T) -->
+    <section id="target" class="section bg-light">
+      <div class="container">
+        <div class="section-header">
+          <span class="step-tag">02 • TARGET (TESTS)</span>
+          <h2>Target Population & Target Behavior</h2>
+        </div>
+
+        <div class="two-col">
+          <div class="card">
+            <span class="badge-dark">TARGET POPULATION</span>
+            <h3>Indian Young Adults (Ages 18-25)</h3>
+            <ul class="clean-list">
+              <li>
+                <strong>Primary Digital Consumers:</strong> 18-25 year-olds
+                represent 88.6% of affected online shoppers in recent Indian
+                survey data (Jain, 2025).
+              </li>
+              <li>
+                <strong>Financial Autonomy:</strong> Unlike younger teenagers
+                whose payments are blocked by parents, university students and
+                young adults hold independent bank accounts and instant
+                <strong>UPI</strong> apps.
+              </li>
+              <li>
+                <strong>High Vulnerability:</strong> Developing impulse control
+                combined with heavy social media usage, peer conformity, and
+                FOMO (Bansal & Mahapatra, 2026).
+              </li>
+            </ul>
+          </div>
+          <div class="card">
+            <span class="badge-red">TARGET BEHAVIOR</span>
+            <h3>Curbing Unplanned Overconsumption</h3>
+            <ul class="clean-list">
+              <li>
+                <strong>Specific Goal:</strong> Reduce impulsive,
+                regret-inducing checkout completions triggered by scarcity and
+                countdown prompts on e-commerce sites.
+              </li>
+              <li>
+                <strong>Why Grassroots?</strong> E-commerce platforms profit
+                directly from urgency dark patterns and have zero incentive to
+                partner with researchers to reduce sales.
+              </li>
+              <li>
+                <strong>Decision Shift:</strong> Interrupt automatic "1-click"
+                checkout habits and restore deliberate spending reflexion.
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. Explore (E) — Behavioral & Structural Obstacles -->
+    <section id="explore" class="section">
+      <div class="container">
+        <div class="section-header">
+          <span class="step-tag">03 • EXPLORE (TESTS)</span>
+          <h2>Behavioral Diagnosis & Structural Obstacles</h2>
+        </div>
+
+        <!-- Interactive Tabs for Behavioral vs Structural -->
+        <div class="tabs">
+          <button
+            class="tab-btn active"
+            onclick="openTab(event, 'behavioral-tab')"
+          >
+            Behavioral Obstacles (COM-B & System 1)
+          </button>
+          <button class="tab-btn" onclick="openTab(event, 'structural-tab')">
+            Structural & Regulatory Gaps (India vs. EU)
+          </button>
+        </div>
+
+        <div id="behavioral-tab" class="tab-content active">
+          <div class="three-col">
+            <div class="card">
+              <h4>Capability (System 1 Hijack)</h4>
+              <p>
+                Urgency timers exploit <strong>System 1</strong> fast, emotional
+                thinking. Even when students know what dark patterns are (only
+                2.9% understand them well), awareness alone fails under time
+                pressure (Taneja et al., 2026; Budimčić).
+              </p>
+            </div>
+            <div class="card">
+              <h4>Opportunity (Frictionless UX)</h4>
+              <p>
+                Stored payment details and instant UPI checkout remove natural
+                spending friction (Zac et al., 2023), while quick-commerce apps
+                frame instant buying as a daily necessity.
+              </p>
+            </div>
+            <div class="card">
+              <h4>Motivation (FOMO & Culture)</h4>
+              <p>
+                FOMO strongly mediates scarcity and buying (<em>r</em> = .64,
+                Gupta, 2026). In India, Hofstede's
+                <strong>Collectivism</strong> and
+                <strong>High Power Distance</strong> amplify social proof and
+                <em>"Auspicious Timing Urgency"</em> during festivals (Juneja,
+                2025).
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <div id="structural-tab" class="tab-content">
+          <div class="table-wrapper">
+            <table>
+              <thead>
+                <tr>
+                  <th>Dimension</th>
+                  <th>European Union (DSA / UCPD)</th>
+                  <th>India (CCPA Guidelines 2023)</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td><strong>Legal Force</strong></td>
+                  <td>
+                    Binding regulations (DSA Art. 25; UCPD Annex I blacklist)
+                    enforced by courts.
+                  </td>
+                  <td>
+                    Illustrative guidelines, relies heavily on voluntary
+                    platform self-audits (2025 advisory).
+                  </td>
+                </tr>
+                <tr>
+                  <td><strong>Enforcement Model</strong></td>
+                  <td>
+                    Proactive regulatory audits & heavy fines (e.g., CNIL
+                    €150M/€60M cookie sanctions).
+                  </td>
+                  <td>
+                    Complaint-driven 3-tier consumer commissions, ill-suited for
+                    small, diffuse losses.
+                  </td>
+                </tr>
+                <tr>
+                  <td><strong>Evidentiary Burden</strong></td>
+                  <td>Concrete transparency thresholds (Omnibus Directive).</td>
+                  <td>
+                    No evidentiary threshold to prove "false urgency" is fake,
+                    platforms claim real demand.
+                  </td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. Solution (S) + Live Interactive Simulator + Ethics -->
+    <section id="solution" class="section bg-light">
+      <div class="container">
+        <div class="section-header">
+          <span class="step-tag">04 • SOLUTION (TESTS)</span>
+          <h2>The PAUSE Browser Extension & Behavioral Levers</h2>
+        </div>
+
+        <p class="lead-text">
+          Because awareness campaigns alone fail (Bongard-Blanchy et al., 2021)
+          and platforms resist regulation, we designed <strong>PAUSE</strong>, a
+          downloadable browser extension introducing
+          <em>positive friction</em> (Sin et al., 2022) at the exact moment of
+          manipulation.
+        </p>
+
+        <!-- 3 Components of PAUSE -->
+        <div class="three-col">
+          <div class="card">
+            <div class="num-circle">1</div>
+            <h4>Pre-purchase PAUSE pop up</h4>
+            <p>
+              Detects countdown timers or low stock tags and triggers a 10
+              second sequential reflection prompt (<strong>P</strong>ause,
+              <strong>A</strong>ssess need, <strong>U</strong>rgency check,
+              <strong>S</strong>pend limit, <strong>E</strong>xit or proceed).
+            </p>
+          </div>
+          <div class="card">
+            <div class="num-circle">2</div>
+            <h4>Post-purchase check-in</h4>
+            <p>
+              A lightweight prompt 24 hours after checkout asking users to rate
+              satisfaction vs. regret, making post-purchase dissonance salient
+              (Jain et al., 2018).
+            </p>
+          </div>
+          <div class="card">
+            <div class="num-circle">3</div>
+            <h4>Monthly impulse digest</h4>
+            <p>
+              An automated monthly email summarizing money saved by abandoned
+              urgency carts and highlighting top dark-pattern triggers.
+            </p>
+          </div>
+        </div>
+
+        <!-- INTERACTIVE LIVE SIMULATOR -->
+        <div class="simulator-box">
+          <div class="sim-header">
+            <span class="badge-red">INTERACTIVE PROTOTYPE</span>
+            <h3>Test the PAUSE Extension Live</h3>
+            <p>
+              Experience how our extension interrupts a fake Diwali flash sale
+              on a mock shopping page !
+            </p>
+          </div>
+          <div class="mock-store">
+            <div class="mock-product">
+              <div class="urgency-banner">
+                🔥 DIWALI FLASH SALE ENDS IN: <span id="fake-timer">04:59</span>
+              </div>
+              <div class="stock-tag">
+                ⚠️ Hurry! Only 2 left in stock - 47 people viewing now⚠️
+              </div>
+              <h4>Wireless Noise-Cancelling Headphones</h4>
+              <p class="price">
+                ₹2,499 <span class="old-price">₹6,999 (64% OFF)</span>
+              </p>
+              <button id="buy-now-btn" class="btn-buy">
+                ⚡ Buy Now (1-Click Checkout)
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- EAST Framework & Ethics -->
+        <div class="two-col" style="margin-top: 2rem">
+          <div class="card">
+            <h3>Why It Works: The EAST Framework</h3>
+            <ul class="clean-list">
+              <li>
+                <strong>Easy:</strong> Free, 1-click browser install, runs
+                automatically in the background.
+              </li>
+              <li>
+                <strong>Attractive:</strong> Framed as a student "money-saving
+                anti-scam hack" rather than a parental restriction.
+              </li>
+              <li>
+                <strong>Social:</strong> Shared through university clubs,
+                displays anonymized peer savings stats.
+              </li>
+              <li>
+                <strong>Timely:</strong> Intervenes at the exact checkout
+                decision point when System 1 is hot.
+              </li>
+            </ul>
+          </div>
+          <div class="card">
+            <h3>Ethical Discussion: Autonomy vs. Friction</h3>
+            <p>
+              Adding friction ("sludge") raises ethical questions about
+              restricting consumer freedom. However,
+              <strong>PAUSE</strong> preserves full autonomy:
+            </p>
+            <ul class="clean-list">
+              <li>
+                <strong>Voluntary Opt-In:</strong> Users choose to install and
+                customize cart price thresholds.
+              </li>
+              <li>
+                <strong>Restoring Agency:</strong> Unlike commercial dark
+                patterns that deceive, positive friction restores System 2
+                agency without banning purchases.
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. Trial & Scale (T & S) -->
+    <section id="trial-scale" class="section">
+      <div class="container">
+        <div class="section-header">
+          <span class="step-tag">05 & 06 • TRIAL & SCALE (TESTS)</span>
+          <h2>Experimental Evaluation & Scaling Roadmap</h2>
+        </div>
+
+        <div class="two-col">
+          <div class="card border-red">
+            <span class="badge-dark">05 • TRIAL (RCT)</span>
+            <h3>4-Week University Randomized Controlled Trial</h3>
+            <ul class="clean-list">
+              <li>
+                <strong>Sample:</strong> 250 Indian university students (ages
+                18-25) recruited before a major sale period.
+              </li>
+              <li>
+                <strong>Design:</strong> Treatment group installs PAUSE, Control
+                group installs a neutral price-tracker extension.
+              </li>
+              <li>
+                <strong>Behavioral Outcomes:</strong> Cart abandonment rate
+                under urgency cues, total monthly discretionary spend,
+                post-purchase regret scores, and 30-day retention (measuring
+                behavior, not just awareness).
+              </li>
+            </ul>
+          </div>
+
+          <div class="card border-red">
+            <span class="badge-red">06 • SCALE & MITIGATIONS</span>
+            <h3>From Campus MVP to Nationwide Protection</h3>
+            <ul class="clean-list">
+              <li>
+                <strong>Phase 1 (0 to 6 months):</strong> Peer led rollout via
+                Indian student unions and campus tech clubs.
+              </li>
+              <li>
+                <strong>Phase 2 (6 to 18 months):</strong> Partner with CCPA's
+                <em>Jago Grahak Jago</em> campaign, crowdsource violation logs
+                to fix weak self-audits.
+              </li>
+              <li>
+                <strong>Phase 3 (more than 18 months):</strong> Transition from
+                desktop extension to a mobile/<strong
+                  >UPI payment-layer API</strong
+                >
+                ("Impulse Guard") to bridge India's mobile shopping gap.
+              </li>
+              <li>
+                <strong>Obstacle Mitigation:</strong> Customizable cart
+                thresholds prevent nudge fatigue, open source updates counter
+                platform UI changes.
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7. References -->
+    <section id="references" class="section bg-light">
+      <div class="container">
+        <div class="section-header">
+          <span class="step-tag">07 • REFERENCES & POLICY LINKS</span>
+          <h2>Academic Literature & Regulatory Sources</h2>
+        </div>
+        <ul class="ref-list">
+          <li>
+            <strong>Bansal, S., & Mahapatra, S. (2026).</strong> FOMO and
+            impulse buying among young adults (18–24). <em>IJIAP</em>.
+          </li>
+          <li>
+            <strong>Bongard-Blanchy, K., et al. (2021).</strong> "I am
+            Definitely Manipulated, Even When I am Aware of it."
+            <em>ACM DIS</em>.
+          </li>
+          <li>
+            <strong>CCPA (2023 & 2025).</strong>
+            <em>Guidelines for Prevention and Regulation of Dark Patterns</em> &
+            Self-Audit Advisory.
+            <a
+              href="https://www.pib.gov.in/PressReleasePage.aspx?PRID=2146813"
+              target="_blank"
+              >PIB Link ↗</a
+            >
+          </li>
+          <li>
+            <strong>European Union (2022).</strong>
+            <em>Digital Services Act (DSA) Article 25</em> & Unfair Commercial
+            Practices Directive (UCPD Annex I).
+          </li>
+          <li>
+            <strong>Gupta, T. (2026).</strong> Impact of Scarcity Messaging on
+            Consumer Buying Patterns in Online Shopping. <em>IJIP</em>.
+          </li>
+          <li>
+            <strong>Jain, S. (2025).</strong> Dark Patterns in Digital Marketing
+            and Consumer Manipulation.
+          </li>
+          <li>
+            <strong>Jain, R., Gautam, & Pasricha (2018).</strong> The Pleasure
+            and the Guilt: Impulse Purchase and Post Purchase Regret.
+            <em>Indian Journal of Marketing</em>.
+          </li>
+          <li>
+            <strong>Juneja, R. (2025).</strong>
+            <em
+              >Dark Patterns in Indian Digital Interfaces: Prevalence, Cultural
+              Perception and User Education</em
+            >. Purdue University.
+          </li>
+          <li>
+            <strong>Mathur, A., et al. (2019).</strong> Dark Patterns at Scale:
+            Findings from a Crawl of 11K Shopping Websites. <em>ACM CSCW</em>.
+            <a href="https://dl.acm.org/doi/10.1145/3359183" target="_blank"
+              >ACM Link ↗</a
+            >
+          </li>
+          <li>
+            <strong
+              >Sin, R., Harris, T., Nilsson, S., & Beck, T. (2022).</strong
+            >
+            Dark patterns in online shopping: do they work and can nudges help
+            mitigate impulse buying?
+          </li>
+          <li>
+            <strong>Taneja, T., Tripathy, A., & Rangaswamy, N. (2026).</strong>
+            Dark Patterns in Indian Quick Commerce Apps: A Student Perspective.
+            <a href="https://arxiv.org/abs/2604.02257" target="_blank"
+              >arXiv Link ↗</a
+            >
+          </li>
+          <li>
+            <strong>Zac, A., et al. (2023).</strong> Dark patterns and consumer
+            vulnerability.
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <div class="container">
+        <p>
+          Behavioral Public Policy Making • SciencesPo • Ana, Iris, Kalyani &
+          Tabara (2026)
+        </p>
+      </div>
+    </footer>
+
+    <!-- PAUSE EXTENSION MODAL (Triggered by Live Demo) -->
+    <div id="pause-modal" class="modal-overlay hidden">
+      <div class="modal-box">
+        <div class="modal-top">
+          <span class="pause-logo">⏸ PAUSE Extension Active</span>
+          <button id="close-modal" class="close-btn">✕</button>
+        </div>
+        <div class="alert-detected">
+          <strong>⚠️ 2 Dark Patterns Detected on this page:</strong> Fake
+          Countdown Timer & Low-Stock Pressure
+        </div>
+        <div id="pause-steps" class="pause-steps">
+          <div class="p-step active" data-step="0">
+            <strong>P - Pause:</strong> Take a 10 seconds breath before paying
+            ₹2,499
+          </div>
+          <div class="p-step" data-step="1">
+            <strong>A - Assess Need:</strong> Did you plan to buy headphones
+            before seeing this timer?
+          </div>
+          <div class="p-step" data-step="2">
+            <strong>U - Urgency Check:</strong> 78% of flash timers on similar
+            sites reset when they hit 00:00
+          </div>
+          <div class="p-step" data-step="3">
+            <strong>S - Spend Check:</strong> This equals 25% of an average
+            student's monthly discretionary budget
+          </div>
+          <div class="p-step" data-step="4">
+            <strong>E - Evaluate:</strong> You are now free to choose with a
+            clear head!
+          </div>
+        </div>
+        <div class="modal-actions">
+          <button id="next-pause-step" class="btn-primary">
+            Next Step (1/5) →
+          </button>
+          <button id="abandon-cart-btn" class="btn-safe hidden">
+            Save ₹2,499 & Close Cart
+          </button>
+          <button id="proceed-anyway-btn" class="btn-ghost hidden">
+            Proceed to Checkout Anyway
+          </button>
+        </div>
+        <p id="sim-feedback" class="sim-feedback"></p>
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
